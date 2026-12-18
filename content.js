@@ -25,8 +25,8 @@
 window.SITE = {
   profile: {
     name: "Manisha Hebbar",
-    headline: "Finance research & writing",
-    roles: ["B.Com (Hons) Financial Management", "US CMA candidate"],
+    headline: "Investment research, market tools and finance writing",
+    roles: ["Partner, Inverika Capital", "B.Com (Hons) Financial Management"],
     location: "Mysuru, India",
     bio: "I study how people should invest, not just what they should buy. My research compares investment strategies across real market cycles using historical fund data, and I write a Substack that explains finance in plain language.",
     email: "hebbarmanisha@gmail.com",
@@ -329,7 +329,7 @@ window.SITE = {
   substack: {
     name: "Manisha Hebbar on Substack",
     url: "https://manishahebbar.substack.com/",
-    tagline: "It all started with my name having the word \"money\" in it. 21, obsessed with finance and always curious about the why of things."
+    tagline: "It all started with my name having the word \"money\" in it. I'm obsessed with finance and always curious about the why of things. Finance has always been a big boys club, well I'm here to switch that up :)"
   },
 
   // Newest first. Date format: YYYY-MM-DD
