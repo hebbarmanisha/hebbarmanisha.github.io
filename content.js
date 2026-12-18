@@ -335,6 +335,13 @@ window.SITE = {
   // Newest first. Date format: YYYY-MM-DD
   writing: [
     {
+      title: "What Is Money Laundering? From a Hollywood Blockbuster to a Bengaluru PG.",
+      subtitle: "One case involved a prime minister, a superyacht and Leonardo DiCaprio. The other involved college students and a few savings accounts.",
+      date: "2026-12-05",
+      url: "https://manishahebbar.substack.com/p/what-is-money-laundering-from-a-hollywood",
+      topic: "Financial crime"
+    },
+    {
       title: "Derivatives Decoded: What are Futures and Options? The Good and The Bad.",
       subtitle: "It isn't that complicated, and we use it in real life more than we realise.",
       date: "2026-11-27",
