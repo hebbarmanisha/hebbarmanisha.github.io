@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "complete": true,
  "indices": [
   "Nifty 50",
@@ -13,7 +13,7 @@
    "v": "Avoid",
    "s": 4.9,
    "f": "reports/MMM.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -23,7 +23,7 @@
    "v": "Hold",
    "s": 6.0,
    "f": "reports/ABT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -31,30 +31,20 @@
    "n": "AbbVie Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.4,
+   "s": 5.5,
    "f": "reports/ABBV.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
    "t": "ACN",
    "n": "Accenture plc",
    "x": "S&P 100",
-   "v": "Accumulate",
+   "v": "Strong Accumulate",
    "s": 8.0,
    "f": "reports/ACN.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
-  },
-  {
-   "t": "ADANIENT.NS",
-   "n": "Adani Enterprises Limited",
-   "x": "Nifty 50",
-   "v": "Avoid",
-   "s": 4.6,
-   "f": "reports/ADANIENT_NS.json",
-   "d": "2026-12-14",
-   "src": "Screener.in"
   },
   {
    "t": "ADANIPORTS.NS",
@@ -63,7 +53,7 @@
    "v": "Accumulate",
    "s": 7.2,
    "f": "reports/ADANIPORTS_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -73,7 +63,7 @@
    "v": "Strong Accumulate",
    "s": 8.3,
    "f": "reports/ADBE.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -81,9 +71,9 @@
    "n": "Advanced Micro Devices, Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.0,
+   "s": 5.9,
    "f": "reports/AMD.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -93,7 +83,7 @@
    "v": "Strong Accumulate",
    "s": 10.0,
    "f": "reports/GOOG.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -103,7 +93,7 @@
    "v": "Hold",
    "s": 6.5,
    "f": "reports/MO.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -113,7 +103,7 @@
    "v": "Accumulate",
    "s": 7.6,
    "f": "reports/AMZN.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -123,7 +113,7 @@
    "v": "Accumulate",
    "s": 9.2,
    "f": "reports/AXP.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -133,7 +123,7 @@
    "v": "Hold",
    "s": 5.9,
    "f": "reports/AMT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -143,7 +133,7 @@
    "v": "Hold",
    "s": 5.2,
    "f": "reports/AMGN.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -153,7 +143,7 @@
    "v": "Accumulate",
    "s": 6.6,
    "f": "reports/APOLLOHOSP_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -163,7 +153,7 @@
    "v": "Accumulate",
    "s": 6.8,
    "f": "reports/AAPL.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -171,9 +161,9 @@
    "n": "Applied Materials, Inc.",
    "x": "S&P 100",
    "v": "Strong Accumulate",
-   "s": 8.6,
+   "s": 8.4,
    "f": "reports/AMAT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -183,7 +173,7 @@
    "v": "Strong Accumulate",
    "s": 8.1,
    "f": "reports/ANET.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -193,7 +183,7 @@
    "v": "Accumulate",
    "s": 7.7,
    "f": "reports/ASIANPAINT_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -201,29 +191,59 @@
    "n": "AT&T Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.0,
+   "s": 5.9,
    "f": "reports/T.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
+  },
+  {
+   "t": "BAJAJ-AUTO.NS",
+   "n": "Bajaj Auto Limited",
+   "x": "Nifty 50",
+   "v": "Accumulate",
+   "s": 7.9,
+   "f": "reports/BAJAJ-AUTO_NS.json",
+   "d": "2026-12-21",
+   "src": "Screener.in"
+  },
+  {
+   "t": "BAJFINANCE.NS",
+   "n": "Bajaj Finance Limited",
+   "x": "Nifty 50",
+   "v": "Strong Accumulate",
+   "s": 9.2,
+   "f": "reports/BAJFINANCE_NS.json",
+   "d": "2026-12-21",
+   "src": "Screener.in"
+  },
+  {
+   "t": "BAJAJFINSV.NS",
+   "n": "Bajaj Finserv Ltd.",
+   "x": "Nifty 50",
+   "v": "Accumulate",
+   "s": 6.8,
+   "f": "reports/BAJAJFINSV_NS.json",
+   "d": "2026-12-21",
+   "src": "Screener.in"
   },
   {
    "t": "BAC",
    "n": "Bank of America Corporation",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.5,
+   "s": 5.4,
    "f": "reports/BAC.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
    "t": "BRK-B",
    "n": "Berkshire Hathaway Inc.",
    "x": "S&P 100",
-   "v": "Hold",
-   "s": 5.5,
+   "v": "Avoid",
+   "s": 5.0,
    "f": "reports/BRK-B.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -231,19 +251,9 @@
    "n": "Bharat Electronics Limited",
    "x": "Nifty 50",
    "v": "Accumulate",
-   "s": 7.8,
+   "s": 7.6,
    "f": "reports/BEL_NS.json",
-   "d": "2026-12-14",
-   "src": "Screener.in"
-  },
-  {
-   "t": "BHARTIARTL.NS",
-   "n": "Bharti Airtel Limited",
-   "x": "Nifty 50",
-   "v": "Hold",
-   "s": 6.5,
-   "f": "reports/BHARTIARTL_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -253,7 +263,7 @@
    "v": "Hold",
    "s": 6.4,
    "f": "reports/BLK.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -263,7 +273,7 @@
    "v": "Hold",
    "s": 8.4,
    "f": "reports/BKNG.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -273,7 +283,7 @@
    "v": "Hold",
    "s": 5.9,
    "f": "reports/BMY.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -281,9 +291,9 @@
    "n": "Broadcom Inc.",
    "x": "S&P 100",
    "v": "Strong Accumulate",
-   "s": 9.0,
+   "s": 9.1,
    "f": "reports/AVGO.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -291,9 +301,9 @@
    "n": "Capital One Financial Corporation",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.2,
+   "s": 5.1,
    "f": "reports/COF.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -301,9 +311,9 @@
    "n": "Caterpillar Inc.",
    "x": "S&P 100",
    "v": "Accumulate",
-   "s": 6.7,
+   "s": 6.6,
    "f": "reports/CAT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -313,7 +323,7 @@
    "v": "Accumulate",
    "s": 6.5,
    "f": "reports/CVX.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -323,7 +333,7 @@
    "v": "Hold",
    "s": 6.2,
    "f": "reports/CIPLA_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -333,7 +343,7 @@
    "v": "Hold",
    "s": 6.3,
    "f": "reports/CSCO.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -341,10 +351,20 @@
    "n": "Citigroup Inc.",
    "x": "S&P 100",
    "v": "Avoid",
-   "s": 3.2,
+   "s": 3.1,
    "f": "reports/C.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
+  },
+  {
+   "t": "COALINDIA.NS",
+   "n": "Coal India Limited",
+   "x": "Nifty 50",
+   "v": "Strong Accumulate",
+   "s": 9.3,
+   "f": "reports/COALINDIA_NS.json",
+   "d": "2026-12-21",
+   "src": "Screener.in"
   },
   {
    "t": "CMCSA",
@@ -353,7 +373,7 @@
    "v": "Accumulate",
    "s": 8.0,
    "f": "reports/CMCSA.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -361,9 +381,9 @@
    "n": "ConocoPhillips",
    "x": "S&P 100",
    "v": "Accumulate",
-   "s": 8.0,
+   "s": 7.9,
    "f": "reports/COP.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -371,9 +391,9 @@
    "n": "Costco Wholesale Corporation",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.0,
+   "s": 6.1,
    "f": "reports/COST.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -383,7 +403,7 @@
    "v": "Avoid",
    "s": 3.6,
    "f": "reports/CVS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -393,17 +413,17 @@
    "v": "Hold",
    "s": 5.1,
    "f": "reports/DHR.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
    "t": "DE",
    "n": "Deere & Company",
    "x": "S&P 100",
-   "v": "Accumulate",
-   "s": 6.7,
+   "v": "Hold",
+   "s": 5.3,
    "f": "reports/DE.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -411,9 +431,9 @@
    "n": "Dell Technologies Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.1,
+   "s": 6.0,
    "f": "reports/DELL.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -423,7 +443,7 @@
    "v": "Avoid",
    "s": 4.4,
    "f": "reports/DUK.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -433,7 +453,7 @@
    "v": "Strong Accumulate",
    "s": 8.8,
    "f": "reports/EICHERMOT_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -441,9 +461,9 @@
    "n": "Eli Lilly and Company",
    "x": "S&P 100",
    "v": "Accumulate",
-   "s": 7.7,
+   "s": 7.8,
    "f": "reports/LLY.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -453,27 +473,17 @@
    "v": "Avoid",
    "s": 4.4,
    "f": "reports/EMR.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
-  },
-  {
-   "t": "ETERNAL.NS",
-   "n": "Eternal Limited",
-   "x": "Nifty 50",
-   "v": "Avoid",
-   "s": 3.8,
-   "f": "reports/ETERNAL_NS.json",
-   "d": "2026-12-14",
-   "src": "Screener.in"
   },
   {
    "t": "FDX",
    "n": "FedEx Corporation",
    "x": "S&P 100",
    "v": "Avoid",
-   "s": 4.5,
+   "s": 4.4,
    "f": "reports/FDX.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -483,7 +493,7 @@
    "v": "Accumulate",
    "s": 6.7,
    "f": "reports/GE.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -493,7 +503,7 @@
    "v": "Hold",
    "s": 5.4,
    "f": "reports/GEV.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -501,9 +511,9 @@
    "n": "General Dynamics Corporation",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.8,
+   "s": 5.9,
    "f": "reports/GD.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -513,7 +523,7 @@
    "v": "Avoid",
    "s": 2.4,
    "f": "reports/GM.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -523,7 +533,7 @@
    "v": "Strong Accumulate",
    "s": 8.2,
    "f": "reports/GILD.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -533,7 +543,7 @@
    "v": "Avoid",
    "s": 1.6,
    "f": "reports/GRASIM_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -543,7 +553,7 @@
    "v": "Hold",
    "s": 5.5,
    "f": "reports/HINDALCO_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -553,7 +563,7 @@
    "v": "Accumulate",
    "s": 7.5,
    "f": "reports/HINDUNILVR_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -561,10 +571,20 @@
    "n": "Intel Corporation",
    "x": "S&P 100",
    "v": "Avoid",
-   "s": 2.9,
+   "s": 2.8,
    "f": "reports/INTC.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
+  },
+  {
+   "t": "INDIGO.NS",
+   "n": "InterGlobe Aviation Limited",
+   "x": "Nifty 50",
+   "v": "Avoid",
+   "s": 5.0,
+   "f": "reports/INDIGO_NS.json",
+   "d": "2026-12-21",
+   "src": "Screener.in"
   },
   {
    "t": "IBM",
@@ -573,7 +593,7 @@
    "v": "Hold",
    "s": 6.1,
    "f": "reports/IBM.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -583,7 +603,7 @@
    "v": "Strong Accumulate",
    "s": 9.4,
    "f": "reports/INTU.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -593,17 +613,17 @@
    "v": "Strong Accumulate",
    "s": 8.6,
    "f": "reports/ISRG.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
-   "t": "ITC.NS",
-   "n": "ITC Limited",
+   "t": "JIOFIN.NS",
+   "n": "Jio Financial Services Limited",
    "x": "Nifty 50",
-   "v": "Strong Accumulate",
-   "s": 8.4,
-   "f": "reports/ITC_NS.json",
-   "d": "2026-12-14",
+   "v": "Hold",
+   "s": 5.8,
+   "f": "reports/JIOFIN_NS.json",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -613,17 +633,17 @@
    "v": "Accumulate",
    "s": 7.3,
    "f": "reports/JNJ.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
    "t": "JPM",
    "n": "JPMorgan Chase & Co.",
    "x": "S&P 100",
-   "v": "Accumulate",
+   "v": "Hold",
    "s": 6.5,
    "f": "reports/JPM.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -633,7 +653,7 @@
    "v": "Accumulate",
    "s": 7.2,
    "f": "reports/JSWSTEEL_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -641,9 +661,9 @@
    "n": "Lam Research Corporation",
    "x": "S&P 100",
    "v": "Strong Accumulate",
-   "s": 9.0,
+   "s": 8.8,
    "f": "reports/LRCX.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -651,9 +671,9 @@
    "n": "Larsen & Toubro Limited",
    "x": "Nifty 50",
    "v": "Avoid",
-   "s": 4.9,
+   "s": 4.8,
    "f": "reports/LT_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -661,9 +681,9 @@
    "n": "Linde plc",
    "x": "S&P 100",
    "v": "Accumulate",
-   "s": 6.8,
+   "s": 6.9,
    "f": "reports/LIN.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -671,9 +691,9 @@
    "n": "Lockheed Martin Corporation",
    "x": "S&P 100",
    "v": "Avoid",
-   "s": 4.6,
+   "s": 4.7,
    "f": "reports/LMT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -681,10 +701,20 @@
    "n": "Lowe's Companies, Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.0,
+   "s": 6.1,
    "f": "reports/LOW.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
+  },
+  {
+   "t": "MARUTI.NS",
+   "n": "Maruti Suzuki India Limited",
+   "x": "Nifty 50",
+   "v": "Accumulate",
+   "s": 6.8,
+   "f": "reports/MARUTI_NS.json",
+   "d": "2026-12-21",
+   "src": "Screener.in"
   },
   {
    "t": "MA",
@@ -693,7 +723,7 @@
    "v": "Hold",
    "s": 6.5,
    "f": "reports/MA.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -703,7 +733,7 @@
    "v": "Hold",
    "s": 5.8,
    "f": "reports/MAXHEALTH_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -711,9 +741,9 @@
    "n": "McDonald's Corporation",
    "x": "S&P 100",
    "v": "Accumulate",
-   "s": 7.8,
+   "s": 7.9,
    "f": "reports/MCD.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -723,7 +753,7 @@
    "v": "Hold",
    "s": 6.3,
    "f": "reports/MDT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -733,7 +763,7 @@
    "v": "Accumulate",
    "s": 7.9,
    "f": "reports/MRK.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -741,9 +771,9 @@
    "n": "Meta Platforms, Inc.",
    "x": "S&P 100",
    "v": "Strong Accumulate",
-   "s": 9.3,
+   "s": 9.2,
    "f": "reports/META.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -753,7 +783,7 @@
    "v": "Strong Accumulate",
    "s": 9.6,
    "f": "reports/MU.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -763,7 +793,7 @@
    "v": "Strong Accumulate",
    "s": 9.2,
    "f": "reports/MSFT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -773,7 +803,7 @@
    "v": "Avoid",
    "s": 4.6,
    "f": "reports/MDLZ.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -781,9 +811,9 @@
    "n": "Morgan Stanley",
    "x": "S&P 100",
    "v": "Avoid",
-   "s": 4.2,
+   "s": 4.1,
    "f": "reports/MS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -791,9 +821,9 @@
    "n": "Netflix, Inc.",
    "x": "S&P 100",
    "v": "Strong Accumulate",
-   "s": 8.6,
+   "s": 8.5,
    "f": "reports/NFLX.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -803,7 +833,7 @@
    "v": "Hold",
    "s": 5.5,
    "f": "reports/NEE.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -813,7 +843,7 @@
    "v": "Strong Accumulate",
    "s": 9.7,
    "f": "reports/NVDA.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -821,9 +851,9 @@
    "n": "Oracle Corporation",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.3,
+   "s": 6.2,
    "f": "reports/ORCL.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -833,7 +863,7 @@
    "v": "Strong Accumulate",
    "s": 8.9,
    "f": "reports/PLTR.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -843,7 +873,7 @@
    "v": "Hold",
    "s": 5.4,
    "f": "reports/PANW.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -853,7 +883,7 @@
    "v": "Hold",
    "s": 5.1,
    "f": "reports/PEP.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -863,7 +893,7 @@
    "v": "Avoid",
    "s": 4.1,
    "f": "reports/PFE.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -873,7 +903,7 @@
    "v": "Accumulate",
    "s": 6.6,
    "f": "reports/PM.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -883,7 +913,7 @@
    "v": "Strong Accumulate",
    "s": 8.2,
    "f": "reports/QCOM.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -891,9 +921,9 @@
    "n": "Reliance Industries Limited",
    "x": "Nifty 50",
    "v": "Hold",
-   "s": 5.9,
+   "s": 5.3,
    "f": "reports/RELIANCE_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -901,9 +931,9 @@
    "n": "RTX Corporation",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.4,
+   "s": 5.5,
    "f": "reports/RTX.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -911,9 +941,9 @@
    "n": "Salesforce, Inc.",
    "x": "S&P 100",
    "v": "Accumulate",
-   "s": 7.2,
+   "s": 7.3,
    "f": "reports/CRM.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -923,7 +953,7 @@
    "v": "Accumulate",
    "s": 9.2,
    "f": "reports/SNDK.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -933,7 +963,7 @@
    "v": "Accumulate",
    "s": 7.6,
    "f": "reports/NOW.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -943,7 +973,7 @@
    "v": "Avoid",
    "s": 4.1,
    "f": "reports/SBUX.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -951,9 +981,9 @@
    "n": "Sun Pharmaceutical Industries Limited",
    "x": "Nifty 50",
    "v": "Strong Accumulate",
-   "s": 8.4,
+   "s": 8.3,
    "f": "reports/SUNPHARMA_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -963,7 +993,7 @@
    "v": "Hold",
    "s": 6.1,
    "f": "reports/TMUS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -973,7 +1003,7 @@
    "v": "Strong Accumulate",
    "s": 8.8,
    "f": "reports/TCS_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -983,7 +1013,7 @@
    "v": "Hold",
    "s": 5.7,
    "f": "reports/TATACONSUM_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -993,17 +1023,7 @@
    "v": "Avoid",
    "s": 4.2,
    "f": "reports/TATASTEEL_NS.json",
-   "d": "2026-12-14",
-   "src": "Screener.in"
-  },
-  {
-   "t": "TECHM.NS",
-   "n": "Tech Mahindra Limited",
-   "x": "Nifty 50",
-   "v": "Hold",
-   "s": 6.3,
-   "f": "reports/TECHM_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -1013,7 +1033,7 @@
    "v": "Hold",
    "s": 6.0,
    "f": "reports/TSLA.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1021,9 +1041,9 @@
    "n": "Texas Instruments Incorporated",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.3,
+   "s": 6.2,
    "f": "reports/TXN.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1031,9 +1051,9 @@
    "n": "The Bank of New York Mellon Corporation",
    "x": "S&P 100",
    "v": "Avoid",
-   "s": 5.0,
+   "s": 4.9,
    "f": "reports/BNY.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1043,7 +1063,7 @@
    "v": "Avoid",
    "s": 4.3,
    "f": "reports/BA.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1053,7 +1073,7 @@
    "v": "Strong Accumulate",
    "s": 9.0,
    "f": "reports/SCHW.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1063,7 +1083,7 @@
    "v": "Accumulate",
    "s": 7.7,
    "f": "reports/KO.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1073,7 +1093,7 @@
    "v": "Avoid",
    "s": 4.9,
    "f": "reports/GS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1083,7 +1103,7 @@
    "v": "Hold",
    "s": 5.6,
    "f": "reports/HD.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1093,7 +1113,7 @@
    "v": "Hold",
    "s": 6.0,
    "f": "reports/PG.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1103,7 +1123,7 @@
    "v": "Avoid",
    "s": 4.6,
    "f": "reports/SO.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1113,7 +1133,7 @@
    "v": "Hold",
    "s": 6.2,
    "f": "reports/DIS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1121,9 +1141,9 @@
    "n": "Thermo Fisher Scientific Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.7,
+   "s": 5.6,
    "f": "reports/TMO.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1133,7 +1153,7 @@
    "v": "Hold",
    "s": 5.4,
    "f": "reports/TITAN_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -1143,7 +1163,7 @@
    "v": "Accumulate",
    "s": 7.2,
    "f": "reports/TRENT_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -1151,9 +1171,9 @@
    "n": "U.S. Bancorp",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.5,
+   "s": 5.4,
    "f": "reports/USB.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1163,7 +1183,7 @@
    "v": "Accumulate",
    "s": 7.8,
    "f": "reports/UBER.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1171,9 +1191,9 @@
    "n": "UltraTech Cement Limited",
    "x": "Nifty 50",
    "v": "Avoid",
-   "s": 4.8,
+   "s": 4.9,
    "f": "reports/ULTRACEMCO_NS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "Screener.in"
   },
   {
@@ -1183,7 +1203,7 @@
    "v": "Accumulate",
    "s": 7.0,
    "f": "reports/UNP.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1193,7 +1213,7 @@
    "v": "Hold",
    "s": 6.0,
    "f": "reports/UPS.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1201,9 +1221,9 @@
    "n": "UnitedHealth Group Incorporated",
    "x": "S&P 100",
    "v": "Avoid",
-   "s": 4.3,
+   "s": 4.2,
    "f": "reports/UNH.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1211,9 +1231,9 @@
    "n": "Verizon Communications Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.5,
+   "s": 5.4,
    "f": "reports/VZ.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1221,9 +1241,9 @@
    "n": "Visa Inc.",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 5.5,
+   "s": 5.4,
    "f": "reports/V.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1233,7 +1253,7 @@
    "v": "Hold",
    "s": 5.1,
    "f": "reports/WMT.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   },
   {
@@ -1241,13 +1261,19 @@
    "n": "Wells Fargo & Company",
    "x": "S&P 100",
    "v": "Hold",
-   "s": 6.0,
+   "s": 5.9,
    "f": "reports/WFC.json",
-   "d": "2026-12-14",
+   "d": "2026-12-21",
    "src": "SEC EDGAR"
   }
  ],
  "skipped": [
+  {
+   "t": "ADANIENT.NS",
+   "n": "Adani Enterprises",
+   "x": "Nifty 50",
+   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+  },
   {
    "t": "AXISBANK.NS",
    "n": "Axis Bank",
@@ -1255,22 +1281,10 @@
    "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
-   "t": "BAJAJ-AUTO.NS",
-   "n": "Bajaj Auto",
+   "t": "BHARTIARTL.NS",
+   "n": "Bharti Airtel",
    "x": "Nifty 50",
-   "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
-  },
-  {
-   "t": "BAJFINANCE.NS",
-   "n": "Bajaj Finance",
-   "x": "Nifty 50",
-   "why": "5 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
-  },
-  {
-   "t": "BAJAJFINSV.NS",
-   "n": "Bajaj Finserv",
-   "x": "Nifty 50",
-   "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "BSE.NS",
@@ -1279,16 +1293,16 @@
    "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
-   "t": "COALINDIA.NS",
-   "n": "Coal India",
-   "x": "Nifty 50",
-   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
-  },
-  {
    "t": "DRREDDY.NS",
    "n": "Dr. Reddy's Laboratories",
    "x": "Nifty 50",
-   "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "5 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+  },
+  {
+   "t": "ETERNAL.NS",
+   "n": "Eternal",
+   "x": "Nifty 50",
+   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "XOM",
@@ -1300,13 +1314,13 @@
    "t": "HCLTECH.NS",
    "n": "HCLTech",
    "x": "Nifty 50",
-   "why": "28 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "32 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "HDFCBANK.NS",
    "n": "HDFC Bank",
    "x": "Nifty 50",
-   "why": "25 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "29 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "HDFCLIFE.NS",
@@ -1321,22 +1335,16 @@
    "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
-   "t": "INDIGO.NS",
-   "n": "IndiGo",
-   "x": "Nifty 50",
-   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
-  },
-  {
    "t": "INFY.NS",
    "n": "Infosys",
    "x": "Nifty 50",
-   "why": "8 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "9 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
-   "t": "JIOFIN.NS",
-   "n": "Jio Financial Services",
+   "t": "ITC.NS",
+   "n": "ITC",
    "x": "Nifty 50",
-   "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "6 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "KOTAKBANK.NS",
@@ -1347,12 +1355,6 @@
   {
    "t": "M&M.NS",
    "n": "Mahindra & Mahindra",
-   "x": "Nifty 50",
-   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
-  },
-  {
-   "t": "MARUTI.NS",
-   "n": "Maruti Suzuki",
    "x": "Nifty 50",
    "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
@@ -1372,13 +1374,13 @@
    "t": "ONGC.NS",
    "n": "Oil and Natural Gas Corporation",
    "x": "Nifty 50",
-   "why": "5 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "10 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "POWERGRID.NS",
    "n": "Power Grid",
    "x": "Nifty 50",
-   "why": "6 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "SBILIFE.NS",
@@ -1390,7 +1392,7 @@
    "t": "SHRIRAMFIN.NS",
    "n": "Shriram Finance",
    "x": "Nifty 50",
-   "why": "5 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   },
   {
    "t": "SBIN.NS",
@@ -1402,7 +1404,13 @@
    "t": "TMPV.NS",
    "n": "Tata Motors Passenger Vehicles",
    "x": "Nifty 50",
-   "why": "3 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+   "why": "7 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
+  },
+  {
+   "t": "TECHM.NS",
+   "n": "Tech Mahindra",
+   "x": "Nifty 50",
+   "why": "4 figures differ between Screener.in and Yahoo Finance by more than 2.0%"
   }
  ]
 }
